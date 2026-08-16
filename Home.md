@@ -23,6 +23,8 @@
 - [[11-代码高亮]] —— `highlight` / `hanabi` / `prettify` / `prism`
 - [[12-高级设置]] —— `vendors` / `fragment_cache` / `verison`
 - [[13-独立页面]] —— 友情链接 / 标签云 / 画廊 / 搜索页创建指南
+- [[14-文章创作与Front-Matter]] —— 创建文章与主题扩展参数
+- [[15-进阶使用]] —— 自定义代码 / CDN / PWA / OpenSearch
 
 ## 快速开始（一句话版）
 
