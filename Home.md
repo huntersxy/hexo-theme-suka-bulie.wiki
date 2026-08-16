@@ -22,6 +22,7 @@
 - [[10-站内搜索]] —— `search` 段 + 站点配置
 - [[11-代码高亮]] —— `highlight` / `hanabi` / `prettify` / `prism`
 - [[12-高级设置]] —— `vendors` / `fragment_cache` / `verison`
+- [[13-独立页面]] —— 友情链接 / 标签云 / 画廊 / 搜索页创建指南
 
 ## 快速开始（一句话版）
 
